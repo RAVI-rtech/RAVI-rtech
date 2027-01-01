@@ -86,6 +86,11 @@ Exploring new ideas in AI, automation, software architecture and modern web tech
 </tr>
 </table>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350"/>
+</p>
+
+
 ## 🛠️ Technology Stack
 
 <p align="center">
