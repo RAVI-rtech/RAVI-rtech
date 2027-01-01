@@ -47,7 +47,9 @@ An AI-powered platform focused on making advanced AI accessible to students, dev
 - Educational and coding tools
 - Unified AI experience
 
-**[Explore AstraMind →](https://astramind.ai.studio)**
+**[Explore AstraMind →](https://github.com/RAVI-rtech/Astramind-Ai.git)**
+
+**[Site url →](https://astramind.ai.studio)**
 
 </td>
 <td width="50%" valign="top">
@@ -62,6 +64,7 @@ A technology initiative focused on software development, AI solutions and modern
 
 **[Explore Repository →](https://github.com/RAVI-rtech/AICONEKT-ODC.git)**
 
+**[Deployed url →](https://ravi-rtech.github.io/AICONEKT-ODC/)**
 </td>
 </tr>
 <tr>
